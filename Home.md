@@ -12,9 +12,12 @@ Voor het ontwerpen van de squadpage hebben wij een schets gemaakt met als idee d
 
 
 
-### Breakdownschets
-<img width="820" alt="Breakdownschets-squadpage-mobile" src="https://user-images.githubusercontent.com/64197688/190131091-fe543536-e209-4097-85c8-3c0233b9f901.png">
+### Breakdownschets Mobile
+<img width="600" alt="Breakdownschets-squadpage-mobile" src="https://user-images.githubusercontent.com/64197688/190143040-afa725df-c0d8-4843-bd83-f2b2844aacb8.png">
 
+
+### Breakdownschets Desktop
+<img src="https://user-images.githubusercontent.com/64197688/190142185-5cf0e46e-83a5-4149-b6e3-c3857c8ceeb2.png" width="600" alt="Breakdownschets-squadpage-desktop">
 
 todo:
 breakdown schets met css 
