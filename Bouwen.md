@@ -1,1 +1,3 @@
-Hier komt de bouwen page
+# Team
+
+# Individueel
