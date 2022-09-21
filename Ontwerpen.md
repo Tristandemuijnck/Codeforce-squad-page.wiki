@@ -1,3 +1,5 @@
+# Team
+
 ## Ontwerpen
 Voor het ontwerpen van de squadpage hebben wij een schets gemaakt met als idee dat het een hub moet voorstellen. De verschillende squads krijgen hun eigen button met, als daar op gedrukt wordt, de leden van de squad daar omheen gecirkeld. Daarna kan er op een lid geklikt worden om naar het visitekaartje te gaan.
 
