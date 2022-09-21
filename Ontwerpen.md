@@ -1,6 +1,5 @@
 # Team
 
-## Ontwerpen
 Voor het ontwerpen van de squadpage hebben wij een schets gemaakt met als idee dat het een hub moet voorstellen. De verschillende squads krijgen hun eigen button met, als daar op gedrukt wordt, de leden van de squad daar omheen gecirkeld. Daarna kan er op een lid geklikt worden om naar het visitekaartje te gaan.
 
 
@@ -15,3 +14,5 @@ Voor het ontwerpen van de squadpage hebben wij een schets gemaakt met als idee d
 ### Breakdownschets Desktop v2
 <img src="https://user-images.githubusercontent.com/43402897/190926028-799d31bb-dd64-4d8d-ad9b-89cd98a28585.png" width="400">
 <img src="https://user-images.githubusercontent.com/43402897/190926083-12d33953-779a-43fe-b103-3a18d5c945ed.png" width="400">
+
+# Individueel
