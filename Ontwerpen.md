@@ -15,4 +15,8 @@ Voor het ontwerpen van de squadpage hebben wij een schets gemaakt met als idee d
 <img src="https://user-images.githubusercontent.com/43402897/190926028-799d31bb-dd64-4d8d-ad9b-89cd98a28585.png" width="400">
 <img src="https://user-images.githubusercontent.com/43402897/190926083-12d33953-779a-43fe-b103-3a18d5c945ed.png" width="400">
 
+
+### Mediaquery
+Voor deze site gebruiken wij 2 mediaqueries, mobile version(max-width: 425px) en desktop version(min-width: 426px). De mobile version zal een max-width krijgen van rond de 425px. Dit houdt in dat alle schermen met een breedte onder 425px de mobile version van de css krijgen. Hier zijn de breedtes aangepast en de lettertypes verkleind. Ook is de layout van de site anders dan op schermen met een breedte boven de 425px.
+
 # Individueel
