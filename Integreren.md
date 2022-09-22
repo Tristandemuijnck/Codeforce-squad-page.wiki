@@ -1,3 +1,1 @@
-# Team
-
-# Individueel
+De integratie van de website verloopt via GitHub. We maken dan ook gebruik van GitHub pages.
