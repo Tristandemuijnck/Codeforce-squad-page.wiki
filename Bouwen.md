@@ -17,3 +17,6 @@ Voor het mergen van onze gemaakte taken waren we nog wel even aan het experiment
 
 
 # Individueel
+
+Het bouwen is voor mij begonnen met het maken van een `<main>` container. Hierin heb ik de aparte sections gemaakt, `<section>` en `<nav>`.
+Vervolgens ben ik aan de slag gegaan met het maken van de carrousel voor de buttons van de verschillende groepen. Deze carrousel is geinspireerd op de website van Sanne 't Hooft, waar hij een carrousel gebruikt voor verschillende soorten ijsjes. Ik vond dit een leuk idee en besloot deze na te maken. Ik begon met het lezen van de broncode van de website. Hierna heb ik de styling en de scripts doorgelezen. Nadat ik een basis idee had van wat alle code uiteindelijk deed, begon ik met het namaken in mijn eigen omgeving. Dit ging eigenlijk meteen goed enkel staat er nog veel code in mijn scripts die mogelijk korter kunnen. (Aandachtspuntje) Vervolgens ben ik bezig geweest met het verbinden van de carrousel en de buttons daarvan met een navigatie list. Deze lijst is verbonden met het specifieke knopje waar op wordt geklikt.
