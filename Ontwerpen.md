@@ -19,7 +19,7 @@ Voor het ontwerpen van de squadpage hebben wij een schets gemaakt met als idee d
 ### Mediaquery
 Voor deze site gebruiken wij 2 mediaqueries, mobile version(max-width: 425px) en desktop version(min-width: 426px). De mobile version zal een max-width krijgen van rond de 425px. Dit houdt in dat alle schermen met een breedte onder 425px de mobile version van de css krijgen. Hier zijn de breedtes aangepast en de lettertypes verkleind. Ook is de layout van de site anders dan op schermen met een breedte boven de 425px.
 
-# Individueel
+# Individueel - Tristan de Muijnck
 
 Voor het ontwerpen van de squadpage had ik vrij snel al een idee van hoe de website eruit moest komen te zien. Omdat het om een soort hub gaat leek het mij een leuk idee om een soort cirkel/web te maken waar alle groepen van de squad in zitten. Ik ben dan ook gelijk begonnen met het maken van een aantal sketches. Eerder genoemde sketches zijn daar het resultaat van. 
 
